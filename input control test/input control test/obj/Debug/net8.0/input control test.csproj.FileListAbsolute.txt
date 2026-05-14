@@ -1,0 +1,70 @@
+C:/Users/Administrator/OneDrive - Otago Polytechnic/programming1/things/input control test/input control test/bin/Debug/net8.0/input control test.exe
+C:/Users/Administrator/OneDrive - Otago Polytechnic/programming1/things/input control test/input control test/bin/Debug/net8.0/input control test.deps.json
+C:/Users/Administrator/OneDrive - Otago Polytechnic/programming1/things/input control test/input control test/bin/Debug/net8.0/input control test.runtimeconfig.json
+C:/Users/Administrator/OneDrive - Otago Polytechnic/programming1/things/input control test/input control test/bin/Debug/net8.0/input control test.dll
+C:/Users/Administrator/OneDrive - Otago Polytechnic/programming1/things/input control test/input control test/bin/Debug/net8.0/input control test.pdb
+C:/Users/Administrator/OneDrive - Otago Polytechnic/programming1/things/input control test/input control test/obj/Debug/net8.0/input control test.GeneratedMSBuildEditorConfig.editorconfig
+C:/Users/Administrator/OneDrive - Otago Polytechnic/programming1/things/input control test/input control test/obj/Debug/net8.0/input control test.AssemblyInfoInputs.cache
+C:/Users/Administrator/OneDrive - Otago Polytechnic/programming1/things/input control test/input control test/obj/Debug/net8.0/input control test.AssemblyInfo.cs
+C:/Users/Administrator/OneDrive - Otago Polytechnic/programming1/things/input control test/input control test/obj/Debug/net8.0/input control test.csproj.CoreCompileInputs.cache
+C:/Users/Administrator/OneDrive - Otago Polytechnic/programming1/things/input control test/input control test/obj/Debug/net8.0/input control test.dll
+C:/Users/Administrator/OneDrive - Otago Polytechnic/programming1/things/input control test/input control test/obj/Debug/net8.0/refint/input control test.dll
+C:/Users/Administrator/OneDrive - Otago Polytechnic/programming1/things/input control test/input control test/obj/Debug/net8.0/input control test.pdb
+C:/Users/Administrator/OneDrive - Otago Polytechnic/programming1/things/input control test/input control test/obj/Debug/net8.0/input control test.genruntimeconfig.cache
+C:/Users/Administrator/OneDrive - Otago Polytechnic/programming1/things/input control test/input control test/obj/Debug/net8.0/ref/input control test.dll
+C:/Users/tayljs2/OneDrive - Otago Polytechnic/programming1/things/input control test/input control test/bin/Debug/net8.0/input control test.exe
+C:/Users/tayljs2/OneDrive - Otago Polytechnic/programming1/things/input control test/input control test/bin/Debug/net8.0/input control test.deps.json
+C:/Users/tayljs2/OneDrive - Otago Polytechnic/programming1/things/input control test/input control test/bin/Debug/net8.0/input control test.runtimeconfig.json
+C:/Users/tayljs2/OneDrive - Otago Polytechnic/programming1/things/input control test/input control test/bin/Debug/net8.0/input control test.dll
+C:/Users/tayljs2/OneDrive - Otago Polytechnic/programming1/things/input control test/input control test/bin/Debug/net8.0/input control test.pdb
+C:/Users/tayljs2/OneDrive - Otago Polytechnic/programming1/things/input control test/input control test/obj/Debug/net8.0/input control test.GeneratedMSBuildEditorConfig.editorconfig
+C:/Users/tayljs2/OneDrive - Otago Polytechnic/programming1/things/input control test/input control test/obj/Debug/net8.0/input control test.AssemblyInfoInputs.cache
+C:/Users/tayljs2/OneDrive - Otago Polytechnic/programming1/things/input control test/input control test/obj/Debug/net8.0/input control test.AssemblyInfo.cs
+C:/Users/tayljs2/OneDrive - Otago Polytechnic/programming1/things/input control test/input control test/obj/Debug/net8.0/input control test.csproj.CoreCompileInputs.cache
+C:/Users/tayljs2/OneDrive - Otago Polytechnic/programming1/things/input control test/input control test/obj/Debug/net8.0/input control test.dll
+C:/Users/tayljs2/OneDrive - Otago Polytechnic/programming1/things/input control test/input control test/obj/Debug/net8.0/refint/input control test.dll
+C:/Users/tayljs2/OneDrive - Otago Polytechnic/programming1/things/input control test/input control test/obj/Debug/net8.0/input control test.pdb
+C:/Users/tayljs2/OneDrive - Otago Polytechnic/programming1/things/input control test/input control test/obj/Debug/net8.0/input control test.genruntimeconfig.cache
+C:/Users/tayljs2/OneDrive - Otago Polytechnic/programming1/things/input control test/input control test/obj/Debug/net8.0/ref/input control test.dll
+/home/james/onedrive/programming1/things/input control test/input control test/bin/Debug/net8.0/input control test
+/home/james/onedrive/programming1/things/input control test/input control test/bin/Debug/net8.0/input control test.deps.json
+/home/james/onedrive/programming1/things/input control test/input control test/bin/Debug/net8.0/input control test.runtimeconfig.json
+/home/james/onedrive/programming1/things/input control test/input control test/bin/Debug/net8.0/input control test.dll
+/home/james/onedrive/programming1/things/input control test/input control test/bin/Debug/net8.0/input control test.pdb
+/home/james/onedrive/programming1/things/input control test/input control test/obj/Debug/net8.0/input control test.GeneratedMSBuildEditorConfig.editorconfig
+/home/james/onedrive/programming1/things/input control test/input control test/obj/Debug/net8.0/input control test.AssemblyInfoInputs.cache
+/home/james/onedrive/programming1/things/input control test/input control test/obj/Debug/net8.0/input control test.AssemblyInfo.cs
+/home/james/onedrive/programming1/things/input control test/input control test/obj/Debug/net8.0/input control test.csproj.CoreCompileInputs.cache
+/home/james/onedrive/programming1/things/input control test/input control test/obj/Debug/net8.0/input control test.dll
+/home/james/onedrive/programming1/things/input control test/input control test/obj/Debug/net8.0/refint/input control test.dll
+/home/james/onedrive/programming1/things/input control test/input control test/obj/Debug/net8.0/input control test.pdb
+/home/james/onedrive/programming1/things/input control test/input control test/obj/Debug/net8.0/input control test.genruntimeconfig.cache
+/home/james/onedrive/programming1/things/input control test/input control test/obj/Debug/net8.0/ref/input control test.dll
+C:\Users\Administrator\OneDrive - Otago Polytechnic\programming1\things\input control test\input control test\bin\Debug\net8.0\input control test.exe
+C:\Users\Administrator\OneDrive - Otago Polytechnic\programming1\things\input control test\input control test\bin\Debug\net8.0\input control test.deps.json
+C:\Users\Administrator\OneDrive - Otago Polytechnic\programming1\things\input control test\input control test\bin\Debug\net8.0\input control test.runtimeconfig.json
+C:\Users\Administrator\OneDrive - Otago Polytechnic\programming1\things\input control test\input control test\bin\Debug\net8.0\input control test.dll
+C:\Users\Administrator\OneDrive - Otago Polytechnic\programming1\things\input control test\input control test\bin\Debug\net8.0\input control test.pdb
+C:\Users\Administrator\OneDrive - Otago Polytechnic\programming1\things\input control test\input control test\obj\Debug\net8.0\input control test.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Administrator\OneDrive - Otago Polytechnic\programming1\things\input control test\input control test\obj\Debug\net8.0\input control test.AssemblyInfoInputs.cache
+C:\Users\Administrator\OneDrive - Otago Polytechnic\programming1\things\input control test\input control test\obj\Debug\net8.0\input control test.AssemblyInfo.cs
+C:\Users\Administrator\OneDrive - Otago Polytechnic\programming1\things\input control test\input control test\obj\Debug\net8.0\input control test.csproj.CoreCompileInputs.cache
+C:\Users\Administrator\OneDrive - Otago Polytechnic\programming1\things\input control test\input control test\obj\Debug\net8.0\input control test.dll
+C:\Users\Administrator\OneDrive - Otago Polytechnic\programming1\things\input control test\input control test\obj\Debug\net8.0\refint\input control test.dll
+C:\Users\Administrator\OneDrive - Otago Polytechnic\programming1\things\input control test\input control test\obj\Debug\net8.0\input control test.pdb
+C:\Users\Administrator\OneDrive - Otago Polytechnic\programming1\things\input control test\input control test\obj\Debug\net8.0\input control test.genruntimeconfig.cache
+C:\Users\Administrator\OneDrive - Otago Polytechnic\programming1\things\input control test\input control test\obj\Debug\net8.0\ref\input control test.dll
+C:\Users\tayljs2\OneDrive - Otago Polytechnic\programming1\things\input control test\input control test\bin\Debug\net8.0\input control test.exe
+C:\Users\tayljs2\OneDrive - Otago Polytechnic\programming1\things\input control test\input control test\bin\Debug\net8.0\input control test.deps.json
+C:\Users\tayljs2\OneDrive - Otago Polytechnic\programming1\things\input control test\input control test\bin\Debug\net8.0\input control test.runtimeconfig.json
+C:\Users\tayljs2\OneDrive - Otago Polytechnic\programming1\things\input control test\input control test\bin\Debug\net8.0\input control test.dll
+C:\Users\tayljs2\OneDrive - Otago Polytechnic\programming1\things\input control test\input control test\bin\Debug\net8.0\input control test.pdb
+C:\Users\tayljs2\OneDrive - Otago Polytechnic\programming1\things\input control test\input control test\obj\Debug\net8.0\input control test.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\tayljs2\OneDrive - Otago Polytechnic\programming1\things\input control test\input control test\obj\Debug\net8.0\input control test.AssemblyInfoInputs.cache
+C:\Users\tayljs2\OneDrive - Otago Polytechnic\programming1\things\input control test\input control test\obj\Debug\net8.0\input control test.AssemblyInfo.cs
+C:\Users\tayljs2\OneDrive - Otago Polytechnic\programming1\things\input control test\input control test\obj\Debug\net8.0\input control test.csproj.CoreCompileInputs.cache
+C:\Users\tayljs2\OneDrive - Otago Polytechnic\programming1\things\input control test\input control test\obj\Debug\net8.0\input control test.dll
+C:\Users\tayljs2\OneDrive - Otago Polytechnic\programming1\things\input control test\input control test\obj\Debug\net8.0\refint\input control test.dll
+C:\Users\tayljs2\OneDrive - Otago Polytechnic\programming1\things\input control test\input control test\obj\Debug\net8.0\input control test.pdb
+C:\Users\tayljs2\OneDrive - Otago Polytechnic\programming1\things\input control test\input control test\obj\Debug\net8.0\input control test.genruntimeconfig.cache
+C:\Users\tayljs2\OneDrive - Otago Polytechnic\programming1\things\input control test\input control test\obj\Debug\net8.0\ref\input control test.dll
